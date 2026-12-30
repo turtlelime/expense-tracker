@@ -16,3 +16,17 @@ Expense Tracker — a free offline tool to track income and expenses, with no in
 Part of the [20 Offline Tools blog](https://github.com/turtlelime/20-offline-tools-blog).
 
 By [Turtlelime](https://github.com/turtlelime).
+
+## Who it helps
+
+Small businesses, creators and anyone who wants a simple offline way to track income, expenses and balance without sign-up.
+
+## Maintainer
+
+Maintained by Tirth Trivedi, founder of Turtlelime.
+
+Website: https://www.turtlelime.com/
+
+## Licence
+
+MIT
